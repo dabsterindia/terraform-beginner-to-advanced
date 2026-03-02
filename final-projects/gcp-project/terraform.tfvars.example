@@ -1,0 +1,14 @@
+# Required: Your GCP project ID
+project_id = "your-gcp-project-id"
+
+project_name = "tf-gcp-project"
+environment  = "dev"
+region       = "us-central1"
+
+node_zones        = ["us-central1-a", "us-central1-b"]
+node_machine_type = "e2-medium"
+min_node_count    = 1
+max_node_count    = 3
+initial_node_count = 1
+
+db_tier = "db-f1-micro"
